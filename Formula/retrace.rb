@@ -1,7 +1,7 @@
 class Retrace < Formula
   desc "Time-travel debugger for Apple Silicon Macs"
   homepage "https://github.com/NMitchem/retrace"
-  url "https://github.com/NMitchem/retrace/archive/refs/tags/v0.3.0.tar.gz"
+  url "https://github.com/NMitchem/retrace/releases/download/v0.3.0/retrace-0.3.0.tar.gz"
   sha256 "eb9eba5ae0683ce45d41c803358577c2e4fd1b1e3e0c2bf5598dbbb936906608"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/NMitchem/retrace.git", branch: "main"
