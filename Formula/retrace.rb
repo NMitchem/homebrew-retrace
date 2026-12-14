@@ -1,8 +1,8 @@
 class Retrace < Formula
   desc "Time-travel debugger for Apple Silicon Macs"
   homepage "https://github.com/NMitchem/retrace"
-  url "https://github.com/NMitchem/retrace/releases/download/v0.4.0/retrace-0.4.0.tar.gz"
-  sha256 "ec15eb27ec5c997d22d8273ec22dbfce97268b33c3664209a57a7b8e693e247e"
+  url "https://github.com/NMitchem/retrace/releases/download/v0.5.0/retrace-0.5.0.tar.gz"
+  sha256 "8ccd4a1786e161c29d2847031d923d4b626644215039b266333ac087751e1503"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/NMitchem/retrace.git", branch: "main"
 
@@ -54,7 +54,7 @@ class Retrace < Formula
   end
 
   test do
-    assert_match "retrace 0.4.0", shell_output("#{bin}/retrace --version")
+    assert_match "retrace 0.5.0", shell_output("#{bin}/retrace --version")
     assert_match "com.apple.security.hypervisor",
                  shell_output("codesign -d --entitlements - #{bin}/retrace 2>&1")
     (testpath/"three.c").write "int main(void){return 3;}\n"
